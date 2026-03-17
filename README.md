@@ -8,12 +8,11 @@ https://github.com/user-attachments/assets/18c62f7a-3363-455d-9aff-06b424949cb7
 
 
 ![dem1](https://github.com/user-attachments/assets/3051f181-25ef-4e59-bbcf-477056b0d299)
-- draw digits on a canvas![dem3](https://github.com/user-attachments/assets/2320f6a9-224b-4b6e-85ab-ff2754313597)
+- capture digits with the camera or pick an image from the gallery
+![dem3](https://github.com/user-attachments/assets/2320f6a9-224b-4b6e-85ab-ff2754313597)
+- draw digits on a canvas
 ![dem2](https://github.com/user-attachments/assets/fd47d0f4-83af-4aef-8ed1-efa90003278f)
 
-
-- capture digits with the camera
-- pick an image from the gallery
 
 The backend preprocesses each image with OpenCV, extracts one or more digits, converts them into an MNIST-like format, and returns a prediction with confidence.
 
