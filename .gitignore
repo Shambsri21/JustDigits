@@ -1,0 +1,66 @@
+# ======================
+# Python / ML
+# ======================
+venv/
+__pycache__/
+*.pyc
+
+# Model files
+*.keras
+*.h5
+
+# Logs
+*.log
+
+# Debug images (only ignore temp ones)
+debug_*.png
+prediction_*.png
+
+# ======================
+# Node / Expo
+# ======================
+node_modules/
+.expo/
+dist/
+web-build/
+
+# Metro
+.metro-health-check*
+
+# Debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# ======================
+# IDE / OS
+# ======================
+.vscode/
+.DS_Store
+
+# ======================
+# Security / Keys
+# ======================
+*.pem
+*.key
+*.p12
+*.p8
+*.jks
+*.mobileprovision
+
+# ======================
+# Env files
+# ======================
+.env*
+.env*.local
+
+# ======================
+# Native builds
+# ======================
+/ios
+/android
+
+# ======================
+# Typescript
+# ======================
+*.tsbuildinfo
